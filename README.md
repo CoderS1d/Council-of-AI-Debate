@@ -64,27 +64,27 @@ A sophisticated multi-agent AI debate system that leverages diverse perspectives
 ## 📸 Screenshots
 
 ### Main Interface
-<img src="docs/screenshots/01-main-interface.png" alt="Council of AI - Main Interface" width="100%"/>
+<img src="docs/screenshots/Screenshot%202026-02-26%20190622.png" alt="Council of AI - Main Interface" width="100%"/>
 
 *Clean, modern UI with header cards, settings sidebar, question input, and live debate log with agent filtering*
 
 ### Agent Responses with Personalization
-<img src="docs/screenshots/02-agent-responses.png" alt="Agent Responses" width="100%"/>
+<img src="docs/screenshots/Screenshot%202026-02-26%20190700.png" alt="Agent Responses" width="100%"/>
 
 *Predicted preference order shown above responses: "Skeptic → Analyst → Empath → Coach"*
 
 ### Judge's Final Answer
-<img src="docs/screenshots/03-judge-final.png" alt="Judge's Final Answer" width="100%"/>
+<img src="docs/screenshots/Screenshot%202026-02-26%20190717.png" alt="Judge's Final Answer" width="100%"/>
 
 *Comprehensive synthesis with Next Actions and Key Risks in a gradient-highlighted card*
 
 ### Artifact Generator
-<img src="docs/screenshots/04-artifact-generator.png" alt="Generate Artifact" width="100%"/>
+<img src="docs/screenshots/Screenshot%202026-02-26%20190729.png" alt="Generate Artifact" width="100%"/>
 
 *Create action checklists, study notes, or tweet summaries from debate results*
 
 ### Feedback Collection
-<img src="docs/screenshots/05-feedback-section.png" alt="Save Feedback" width="100%"/>
+<img src="docs/screenshots/Screenshot%202026-02-26%20190744.png" alt="Save Feedback" width="100%"/>
 
 *Intuitive feedback interface with rating sliders and horizontal radio selection for best response*
 
