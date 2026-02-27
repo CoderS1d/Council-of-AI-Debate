@@ -619,10 +619,3 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ---
 
-<div align="center">
-
-**Built with ❤️ for better AI conversations**
-
-[Report Bug](https://github.com/yourusername/council-of-ai/issues) • [Request Feature](https://github.com/yourusername/council-of-ai/issues) • [Documentation](https://github.com/yourusername/council-of-ai/wiki)
-
-</div>
