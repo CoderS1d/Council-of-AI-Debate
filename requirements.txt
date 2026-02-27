@@ -1,0 +1,9 @@
+streamlit
+python-dotenv
+pydantic
+requests
+numpy
+pandas
+scikit-learn
+sentence-transformers
+joblib

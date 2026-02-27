@@ -1,0 +1,26 @@
+{
+  "model_metadata": {
+    "embedder_model": "all-MiniLM-L6-v2",
+    "regressor_type": "ridge",
+    "num_samples": 12,
+    "timestamp": "2026-02-26T18:35:32.188974",
+    "metrics": {
+      "cv_r2_mean": -1.461560845375061,
+      "cv_r2_std": 2.706485948976414,
+      "train_mae": 0.6147199273109436,
+      "total_samples": 12
+    }
+  },
+  "rating_prediction": {
+    "mae": 0.6147198875745138,
+    "mse": 0.4937766816113604,
+    "rmse": 0.7026924516538942,
+    "r2": 0.33547811072863654,
+    "num_samples": 12
+  },
+  "ranking_accuracy": {
+    "top1_accuracy": 1.0,
+    "top1_correct": 3,
+    "total_questions": 3
+  }
+}
